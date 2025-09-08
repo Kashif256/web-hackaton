@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Clothes</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="food.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">AFK.in</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="clothes.html">Clothes</a></li>
+                <li><a href="furniture.html">Furniture</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Clothes</h1>
+
+        <div class="large-display" id="largeDisplay" style="display: none;">
+            <button class="close-btn" onclick="closeLargeView()">×</button>
+            <img id="largeImage" src="" alt="Clothes Image">
+            <h2 id="largeName"></h2>
+            <p id="largeIngredients"></p>
+        </div>
+
+        <div class="food-grid">
+            <!-- 12 items -->
+            <div class="food-item" onclick="showLargeView('T-Shirt', 'Comfortable cotton t-shirt.', '$19.99', 'https://images.unsplash.com/photo-1520974735194-62f36c6e793d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1520974735194-62f36c6e793d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="T-Shirt">
+                <h3>T-Shirt</h3>
+                <p>$19.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Jeans', 'Stylish denim jeans.', '$39.99', 'https://images.unsplash.com/photo-1593032465175-19b4c68ae1b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1593032465175-19b4c68ae1b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Jeans">
+                <h3>Jeans</h3>
+                <p>$39.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Jacket', 'Warm winter jacket.', '$59.99', 'https://images.unsplash.com/photo-1618354696996-7b99d7879b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1618354696996-7b99d7879b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Jacket">
+                <h3>Jacket</h3>
+                <p>$59.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Dress', 'Elegant evening dress.', '$89.99', 'https://images.unsplash.com/photo-1562158078-9a362a6fb0f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1562158078-9a362a6fb0f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Dress">
+                <h3>Dress</h3>
+                <p>$89.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Skirt', 'Floral summer skirt.', '$29.99', 'https://images.unsplash.com/photo-1593032458412-d79e349c5212?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1593032458412-d79e349c5212?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Skirt">
+                <h3>Skirt</h3>
+                <p>$29.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Sweater', 'Cozy knit sweater.', '$49.99', 'https://images.unsplash.com/photo-1587613757687-6e9e6e73a60d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1587613757687-6e9e6e73a60d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Sweater">
+                <h3>Sweater</h3>
+                <p>$49.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Blazer', 'Sharp tailored blazer.', '$69.99', 'https://images.unsplash.com/photo-1556909119-4e7b3a34f658?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1556909119-4e7b3a34f658?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Blazer">
+                <h3>Blazer</h3>
+                <p>$69.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Hat', 'Stylish summer hat.', '$14.99', 'https://images.unsplash.com/photo-1593032465351-3f186e1ecbe0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1593032465351-3f186e1ecbe0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Hat">
+                <h3>Hat</h3>
+                <p>$14.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Scarf', 'Elegant silk scarf.', '$24.99', 'https://images.unsplash.com/photo-1607746882042-944635dfe10e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Scarf">
+                <h3>Scarf</h3>
+                <p>$24.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Shoes', 'Comfortable running shoes.', '$49.99', 'https://images.unsplash.com/photo-1618354696996-7b99d7879b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1618354696996-7b99d7879b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Shoes">
+                <h3>Shoes</h3>
+                <p>$49.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showLargeView(name, ingredients, price, imageUrl) {
+            document.getElementById('largeImage').src = imageUrl;
+            document.getElementById('largeName').innerText = name + " - " + price;
+            document.getElementById('largeIngredients').innerText = ingredients;
+            document.getElementById('largeDisplay').style.display = 'block';
+        }
+
+        function closeLargeView() {
+            document.getElementById('largeDisplay').style.display = 'none';
+        }
+
+        function likeFood(event) {
+            event.stopPropagation();
+            alert("You liked this item!");
+        }
+
+        function orderFood(event) {
+            event.stopPropagation();
+            alert("Order placed!");
+        }
+
+        function addToCart(event) {
+            event.stopPropagation();
+            alert("Added to cart!");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Electronics</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="food.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">AFK.in</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="clothes.html">Clothes</a></li>
+                <li><a href="furniture.html">Furniture</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Electronics</h1>
+
+        <div class="large-display" id="largeDisplay" style="display: none;">
+            <button class="close-btn" onclick="closeLargeView()">×</button>
+            <img id="largeImage" src="" alt="Electronics Image">
+            <h2 id="largeName"></h2>
+            <p id="largeIngredients"></p>
+        </div>
+
+        <div class="food-grid">
+            <!-- 12 items -->
+            <div class="food-item" onclick="showLargeView('Smartphone', 'Latest model with advanced features.', '$699', 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Smartphone">
+                <h3>Smartphone</h3>
+                <p>$699</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Laptop', 'High-performance laptop.', '$999', 'https://images.unsplash.com/photo-1587825140708-7ca74f6f4a69?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1587825140708-7ca74f6f4a69?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Laptop">
+                <h3>Laptop</h3>
+                <p>$999</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Headphones', 'Noise-cancelling headphones.', '$199', 'https://images.unsplash.com/photo-1580894908361-0e5dbadbbcd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1580894908361-0e5dbadbbcd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Headphones">
+                <h3>Headphones</h3>
+                <p>$199</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Smartwatch', 'Track your activities.', '$149', 'https://images.unsplash.com/photo-1581090700227-3fba7eb8cf00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1581090700227-3fba7eb8cf00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Smartwatch">
+                <h3>Smartwatch</h3>
+                <p>$149</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Camera', 'High-resolution DSLR camera.', '$499', 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Camera">
+                <h3>Camera</h3>
+                <p>$499</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Tablet', 'Portable and lightweight tablet.', '$299', 'https://images.unsplash.com/photo-1581090700308-4cfa33cc2c1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1581090700308-4cfa33cc2c1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Tablet">
+                <h3>Tablet</h3>
+                <p>$299</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Bluetooth Speaker', 'Portable and powerful sound.', '$89', 'https://images.unsplash.com/photo-1589184200465-66ae5824b6c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1589184200465-66ae5824b6c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Bluetooth Speaker">
+                <h3>Bluetooth Speaker</h3>
+                <p>$89</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Monitor', 'High-definition computer monitor.', '$229', 'https://images.unsplash.com/photo-1581090700156-0fb48aeeced7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1581090700156-0fb48aeeced7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Monitor">
+                <h3>Monitor</h3>
+                <p>$229</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Keyboard', 'Mechanical keyboard with RGB lights.', '$79', 'https://images.unsplash.com/photo-1589184537082-5d75fcf7f916?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1589184537082-5d75fcf7f916?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Keyboard">
+                <h3>Keyboard</h3>
+                <p>$79</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Router', 'High-speed wireless router.', '$59', 'https://images.unsplash.com/photo-1581090700294-8894db38b5ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1581090700294-8894db38b5ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Router">
+                <h3>Router</h3>
+                <p>$59</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Smart TV', 'Ultra HD smart television.', '$799', 'https://images.unsplash.com/photo-1598899134739-20c2b9d64035?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1598899134739-20c2b9d64035?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Smart TV">
+                <h3>Smart TV</h3>
+                <p>$799</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showLargeView(name, ingredients, price, imageUrl) {
+            document.getElementById('largeImage').src = imageUrl;
+            document.getElementById('largeName').innerText = name + " - " + price;
+            document.getElementById('largeIngredients').innerText = ingredients;
+            document.getElementById('largeDisplay').style.display = 'block';
+        }
+
+        function closeLargeView() {
+            document.getElementById('largeDisplay').style.display = 'none';
+        }
+
+        function likeFood(event) {
+            event.stopPropagation();
+            alert("You liked this item!");
+        }
+
+        function orderFood(event) {
+            event.stopPropagation();
+            alert("Order placed!");
+        }
+
+        function addToCart(event) {
+            event.stopPropagation();
+            alert("Added to cart!");
+        }
+    </script>
+</body>
+</html>

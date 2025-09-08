@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Food</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="food.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">AFK.in</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="clothes.html">Clothes</a></li>
+                <li><a href="furniture.html">Furniture</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Food Menu</h1>
+
+        <!-- Large Display Area -->
+        <div class="large-display" id="largeDisplay" style="display: none;">
+            <button class="close-btn" onclick="closeLargeView()">×</button>
+            <img id="largeImage" src="" alt="Food Image">
+            <h2 id="largeName"></h2>
+            <p id="largeIngredients"></p>
+        </div>
+
+        <!-- Grid of Food Items -->
+        <div class="food-grid">
+            <div class="food-item" onclick="showLargeView('Salad Bowl', 'Fresh vegetables with light dressing.', '$9.99', 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Salad Bowl">
+                <h3>Salad Bowl</h3>
+                <p>$9.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Grilled Chicken', 'Grilled chicken with herbs and spices.', '$14.99', 'https://images.unsplash.com/photo-1617191510453-69b9e01a5e7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1617191510453-69b9e01a5e7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Grilled Chicken">
+                <h3>Grilled Chicken</h3>
+                <p>$14.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Pasta Alfredo', 'Creamy Alfredo sauce pasta.', '$11.99', 'https://images.unsplash.com/photo-1601050693506-31ab63bcd6b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1601050693506-31ab63bcd6b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Pasta Alfredo">
+                <h3>Pasta Alfredo</h3>
+                <p>$11.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Steak', 'Grilled steak with peppercorn sauce.', '$19.99', 'https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Steak">
+                <h3>Steak</h3>
+                <p>$19.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Seafood Platter', 'A selection of seafood delights.', '$22.99', 'https://images.unsplash.com/photo-1612197527381-01b6f867b7ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1612197527381-01b6f867b7ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Seafood Platter">
+                <h3>Seafood Platter</h3>
+                <p>$22.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Veggie Pizza', 'Delicious pizza topped with fresh vegetables.', '$10.99', 'https://images.unsplash.com/photo-1612392061780-9bb94fbaf68c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1612392061780-9bb94fbaf68c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Veggie Pizza">
+                <h3>Veggie Pizza</h3>
+                <p>$10.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Fruit Salad', 'Fresh fruits with honey dressing.', '$8.99', 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Fruit Salad">
+                <h3>Fruit Salad</h3>
+                <p>$8.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Chicken Wings', 'Spicy grilled chicken wings.', '$13.99', 'https://images.unsplash.com/photo-1604908813538-4b40c9239bc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1604908813538-4b40c9239bc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Chicken Wings">
+                <h3>Chicken Wings</h3>
+                <p>$13.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Beef Burger', 'Juicy beef burger with fresh toppings.', '$12.99', 'https://images.unsplash.com/photo-1598378848230-5f391558d524?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1598378848230-5f391558d524?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Beef Burger">
+                <h3>Beef Burger</h3>
+                <p>$12.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Sushi Platter', 'Fresh sushi with wasabi and ginger.', '$18.99', 'https://images.unsplash.com/photo-1605559426330-403f7d6314ed?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1605559426330-403f7d6314ed?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Sushi Platter">
+                <h3>Sushi Platter</h3>
+                <p>$18.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Pancake Stack', 'Fluffy pancakes with syrup.', '$8.99', 'https://images.unsplash.com/photo-1587731645814-7c9144e8c209?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1587731645814-7c9144e8c209?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Pancake Stack">
+                <h3>Pancake Stack</h3>
+                <p>$8.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Ice Cream Sundae', 'Vanilla ice cream with toppings.', '$6.99', 'https://images.unsplash.com/photo-1599785209707-7bb1b4ce7c65?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1599785209707-7bb1b4ce7c65?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Ice Cream Sundae">
+                <h3>Ice Cream Sundae</h3>
+                <p>$6.99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showLargeView(name, ingredients, price, imageUrl) {
+            document.getElementById('largeImage').src = imageUrl;
+            document.getElementById('largeName').innerText = name + " - " + price;
+            document.getElementById('largeIngredients').innerText = ingredients;
+            document.getElementById('largeDisplay').style.display = 'block';
+        }
+
+        function closeLargeView() {
+            document.getElementById('largeDisplay').style.display = 'none';
+        }
+
+        function likeFood(event) {
+            event.stopPropagation();
+            alert("You liked this food!");
+        }
+
+        function orderFood(event) {
+            event.stopPropagation();
+            alert("Order placed!");
+        }
+    </script>
+</body>
+</html>

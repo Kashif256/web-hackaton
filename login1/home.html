@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">AFK.in</div>
+        <nav>
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="clothes.html">Clothes</a></li>
+                <li><a href="furniture.html">Furniture</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Welcome to AFK Store!</h1>
+        <p>Choose a category to explore the best products.</p>
+        <div class="categories">
+            <div class="category"><a class="section" href="about.html">About</a></div>
+            <div class="category"><a class="section" href="food.html">Food</a></div>
+            <div class="category"><a class="section" href="clothes.html">Clothes</a></div>
+            <div class="category"><a class="section" href="furniture.html">Furniture</a></div>
+            <div class="category"><a class="section" href="electronics.html">Electronics</a></div>
+        </div>
+
+        <!-- Video Section -->
+        <div class="video-container">
+            <h2>Watch Our Store Intro</h2>
+            <video id="myVideo" src="C:\Users\kashi\OneDrive\Documents\Desktop\login1\Screen Recording 2025-09-08 214333.mp4"></video>
+            <div class="controls">
+                <button id="playPause">Play</button>
+                <button id="resume">Restart</button>
+                <button id="normalSpeed">1x Speed</button>
+                <button id="doubleSpeed">2x Speed</button>
+            </div>
+        </div>
+        <!-- Welcome Audio Section -->
+        <div class="audio-container">
+            <h2>Welcome Message</h2>
+            <audio id="welcomeAudio">
+                <source src="welcome-home.mp3" type="audio/mpeg">Your browser does not support the audio element.
+            </audio>
+            <div class="audio-controls">
+                <button id="playBtn">Play</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="replayBtn">Replay</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const video = document.getElementById("myVideo");
+        const playPauseBtn = document.getElementById("playPause");
+        const resumeBtn = document.getElementById("resume");
+        const normalSpeedBtn = document.getElementById("normalSpeed");
+        const doubleSpeedBtn = document.getElementById("doubleSpeed");
+
+        playPauseBtn.addEventListener("click", () => {
+            if (video.paused) {
+                video.play();
+                playPauseBtn.textContent = "Pause";
+            } else {
+                video.pause();
+                playPauseBtn.textContent = "Play";
+            }
+        });
+
+        resumeBtn.addEventListener("click", () => {
+            video.currentTime = 0;
+            video.play();
+            playPauseBtn.textContent = "Pause";
+        });
+
+        normalSpeedBtn.addEventListener("click", () => {
+            video.playbackRate = 1;
+        });
+
+        doubleSpeedBtn.addEventListener("click", () => {
+            video.playbackRate = 2;
+        });
+        const audio = document.getElementById("welcomeAudio");
+        const playBtn = document.getElementById("playBtn");
+        const pauseBtn = document.getElementById("pauseBtn");
+        const replayBtn = document.getElementById("replayBtn");
+
+        // Autoplay when page loads
+        window.addEventListener("load", () => {
+            audio.play().catch(() => {
+                console.log("Autoplay blocked, user must click Play.");
+            });
+        });
+        playBtn.addEventListener("click", () => {
+            audio.play();
+        });
+        pauseBtn.addEventListener("click", () => {
+            audio.pause();
+        });
+        replayBtn.addEventListener("click", () => {
+            audio.currentTime = 0;
+            audio.play();
+        });
+    </script>
+</body>
+</html>

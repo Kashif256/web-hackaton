@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Furniture</title>
+    <link rel="stylesheet" href="furniture.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">AFK.in</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="clothes.html">Clothes</a></li>
+                <li><a href="furniture.html">Furniture</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Furniture</h1>
+
+        <div class="large-display" id="largeDisplay" style="display: none;">
+            <button class="close-btn" onclick="closeLargeView()">×</button>
+            <img id="largeImage" src="" alt="Furniture Image">
+            <h2 id="largeName"></h2>
+            <p id="largeIngredients"></p>
+        </div>
+
+        <div class="food-grid">
+            <!-- 12 Furniture Items -->
+            <div class="food-item" onclick="showLargeView('Sofa', 'Comfortable 3-seater sofa.', '$499', 'https://images.unsplash.com/photo-1616627983826-fb5f1a8cdd9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1616627983826-fb5f1a8cdd9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Sofa">
+                <h3>Sofa</h3>
+                <p>$499</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Dining Table', 'Wooden dining table for six.', '$299', 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Dining Table">
+                <h3>Dining Table</h3>
+                <p>$299</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Bed', 'King-size bed with headboard.', '$799', 'https://images.unsplash.com/photo-1583525986058-b7f5eb8bb35c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1583525986058-b7f5eb8bb35c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Bed">
+                <h3>Bed</h3>
+                <p>$799</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Wardrobe', 'Spacious wardrobe with sliding doors.', '$399', 'https://images.unsplash.com/photo-1567016540548-7fdd14e98b3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1567016540548-7fdd14e98b3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Wardrobe">
+                <h3>Wardrobe</h3>
+                <p>$399</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Bookshelf', 'Modern bookshelf for your home.', '$149', 'https://images.unsplash.com/photo-1584447134473-68b3c8c15d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1584447134473-68b3c8c15d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Bookshelf">
+                <h3>Bookshelf</h3>
+                <p>$149</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Armchair', 'Elegant armchair for relaxing.', '$199', 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Armchair">
+                <h3>Armchair</h3>
+                <p>$199</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Coffee Table', 'Glass top coffee table.', '$129', 'https://images.unsplash.com/photo-1600585154261-8b7e8f40c2da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1600585154261-8b7e8f40c2da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Coffee Table">
+                <h3>Coffee Table</h3>
+                <p>$129</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Desk', 'Minimalist study desk.', '$179', 'https://images.unsplash.com/photo-1600585154134-1a99e5ce51be?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1600585154134-1a99e5ce51be?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Desk">
+                <h3>Desk</h3>
+                <p>$179</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('TV Stand', 'Wooden stand for TV.', '$99', 'https://images.unsplash.com/photo-1584447134307-7e0e4913c1b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1584447134307-7e0e4913c1b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="TV Stand">
+                <h3>TV Stand</h3>
+                <p>$99</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Dresser', 'Spacious dresser with drawers.', '$159', 'https://images.unsplash.com/photo-1600585154289-1b0fc4e94fc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1600585154289-1b0fc4e94fc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Dresser">
+                <h3>Dresser</h3>
+                <p>$159</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Recliner', 'Comfortable recliner chair.', '$249', 'https://images.unsplash.com/photo-1584447134356-09c6b5b1f9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1584447134356-09c6b5b1f9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Recliner">
+                <h3>Recliner</h3>
+                <p>$249</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="food-item" onclick="showLargeView('Cabinet', 'Storage cabinet with shelves.', '$129', 'https://images.unsplash.com/photo-1600585154275-2b06d8c3c315?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60')">
+                <img src="https://images.unsplash.com/photo-1600585154275-2b06d8c3c315?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Cabinet">
+                <h3>Cabinet</h3>
+                <p>$129</p>
+                <div class="buttons">
+                    <button onclick="likeFood(event)">Like ❤️</button>
+                    <button onclick="orderFood(event)">Order</button>
+                    <button onclick="addToCart(event)">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showLargeView(name, ingredients, price, imageUrl) {
+            document.getElementById('largeImage').src = imageUrl;
+            document.getElementById('largeName').innerText = name + " - " + price;
+            document.getElementById('largeIngredients').innerText = ingredients;
+            document.getElementById('largeDisplay').style.display = 'block';
+        }
+
+        function closeLargeView() {
+            document.getElementById('largeDisplay').style.display = 'none';
+        }
+
+        function likeFood(event) {
+            event.stopPropagation();
+            alert("You liked this item!");
+        }
+
+        function orderFood(event) {
+            event.stopPropagation();
+            alert("Order placed!");
+        }
+
+        function addToCart(event) {
+            event.stopPropagation();
+            alert("Added to cart!");
+        }
+    </script>
+</body>
+</html>
